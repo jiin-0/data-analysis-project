@@ -4,4 +4,4 @@ data는 GNPS는 Web API를 활용하였으며, MoNA의 경우 LC-MS/MS_positive_
 
 MoNA Source: https://mona.fiehnlab.ucdavis.edu/downloads
 
-GNPS: https://library.gnps2.org/?utm_source=chatgpt.com
+GNPS: https://library.gnps2.org/
